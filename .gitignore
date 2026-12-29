@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+.coverage
+htmlcov/
+
+# Build and distribution
+build/
+dist/
+*.deb
+*.zip
+*.tar.gz
+*.AppImage
+
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+secrets.json
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.swp
+*.old
+.cache/
+
+# IDE
+.vscode/
+.idea/
+
+# Operating systems
+.DS_Store
+Thumbs.db
+
+# Local configuration
+config.local.json
+settings.local.json
+
+# Backups
+backup/
+backups/

@@ -1,0 +1,5 @@
+# Disclaimer / Aviso de responsabilidade
+
+Lucent is an independent experimental project, developed with AI assistance. It is not affiliated with or endorsed by Apple, GNOME or Canonical. Compatibility, uninterrupted operation and absence of defects are not guaranteed. Back up important data, inspect the code and test in a non-critical environment. The maintainer makes no commitment to ongoing support or updates. Nothing here excludes rights or liabilities that cannot lawfully be excluded. This notice is not a software license.
+
+Lucent é um projeto independente e experimental, desenvolvido com auxílio de IA. Não possui vínculo ou endosso da Apple, GNOME ou Canonical. Não há garantia de compatibilidade, funcionamento ininterrupto ou ausência de defeitos. Faça backups, revise o código e teste em ambiente não crítico. Não há compromisso de suporte ou atualizações contínuas. Este aviso não exclui direitos ou responsabilidades cuja exclusão seja vedada por lei, nem substitui uma licença de software.
